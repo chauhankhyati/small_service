@@ -1,0 +1,48 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+.next/
+out/
+
+# React
+coverage/
+.vite/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Testing
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Uploads (if generated locally)
+uploads/*
+!uploads/.gitkeep
